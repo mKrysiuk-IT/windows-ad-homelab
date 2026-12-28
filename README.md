@@ -15,5 +15,12 @@ Key Tasks Completed
 • Provisioned domain user accounts (j.kowalski, a.nowak) and configured role-based access via Security Groups (GRP_IT_Support).
 • Joined CLIENT01 to the krysiuk.local domain and verified domain authentication (whoami, hostname).
 • Created, linked, and enforced a Group Policy Object (GPO_Block_Control_Panel) restricting Control Panel access for the IT Organizational Unit, verified via gpupdate /force.
+- Automated Active Directory user provisioning and security group assignment using PowerShell (`Create-ADUser.ps1`).
+
 
 Screenshots
+![Server Manager Roles](01_server_menager_roles.png)
+![Active Directory Users and Computers](02_add_users_computers.png)
+![Client Domain Join](03_client_domain_join.png)
+![GPO Restriction](04_gpo_restriction.png)
+![PowerShell AD User Creation](05_powershel_ad_user.png)
